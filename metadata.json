@@ -1,0 +1,5 @@
+{
+  "name": "Zenith - Personal Growth Dashboard",
+  "description": "A high-fidelity self-improvement dashboard featuring habit tracking, goal setting, progress visualization with Recharts, and AI-powered coaching using Gemini.",
+  "requestFramePermissions": []
+}
